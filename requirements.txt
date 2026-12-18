@@ -1,0 +1,4 @@
+Appium-Python-Client==6.0.9
+selenium==4.51.0
+pytest==9.2.0
+pytest-html==4.2.0

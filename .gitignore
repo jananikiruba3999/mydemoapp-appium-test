@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+screenshots/*.png
+report.html
+*.pdf
+day07_notes.md
+START_HERE_day07.md
+interview_questions/
