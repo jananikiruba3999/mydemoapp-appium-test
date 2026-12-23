@@ -27,8 +27,10 @@ test_*.py          tests (no waits, no locators, only page methods + asserts)
 - Locators prefer **accessibility id**, then **resource-id**.
 
 ## Run
-Requirements: Android emulator (`emulator-5554`) with My Demo App installed, Appium server with the UiAutomator2 driver on `http://127.0.0.1:4723`.
+Requirements: Android emulator (`emulator-5554`) with My Demo App installed ([download version 2.3.0](https://github.com/saucelabs/my-demo-app-android/releases/tag/2.3.0), file `mda-2.3.0-27.apk`), Appium server with the UiAutomator2 driver on `http://127.0.0.1:4723`.
 ```
+git clone https://github.com/jananikiruba3999/mydemoapp-appium-test.git
+cd mydemoapp-appium-test
 pip install -r requirements.txt
 appium                                  # terminal 1
 py -m pytest -v                         # all tests
